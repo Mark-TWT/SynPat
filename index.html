@@ -1,210 +1,516 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="SynPat — Building ideas into reality.">
-  <meta name="theme-color" content="#f4f3ed">
-  <title>SynPat | Creative Solutions</title>
+
+  <meta name="description" content="SynPat — Synthetic Patient Data Generator and AI Application for Geriatric Care.">
+  <meta name="theme-color" content="#ffffff">
+
+  <title>SynPat | Synthetic Patient</title>
+
+  <!-- SynPat browser tab icon -->
   <link rel="icon" type="image/png" href="assets/images/favicon.png">
 
+  <!-- Stylesheet and JavaScript -->
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
+
 <body>
+
   <a class="skip-link" href="#main">Skip to content</a>
 
+  <!-- HEADER -->
   <header class="site-header">
     <div class="container header-inner">
-    <a href="#home" class="logo" aria-label="SynPat home">
-  <img src="assets/images/logo.webp.png" alt="">
-  <span>SynPat</span>
-</a>
 
-      <button class="menu-toggle" type="button" aria-label="Open navigation menu"
-              aria-expanded="false" aria-controls="primary-navigation">
-        <span></span><span></span><span></span>
+      <a href="#home" class="logo" aria-label="SynPat home">
+        <img src="assets/images/logo.webp.png" alt="">
+        <span>SynPat</span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="primary-navigation">
+
+        <span></span>
+        <span></span>
+        <span></span>
       </button>
 
       <nav class="site-nav" id="primary-navigation" aria-label="Main navigation">
+
         <ul class="nav-links">
           <li><a href="#home">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#services">Services</a></li>
+          <li><a href="#project">Project</a></li>
+          <li><a href="#approach">Approach</a></li>
+          <li><a href="#benefits">Benefits</a></li>
           <li><a href="#news">News</a></li>
+          <li><a href="#publications">Publications</a></li>
+          <li><a href="#partners">Partners</a></li>
         </ul>
-        <a href="#contact" class="nav-button">LET'S TALK <span aria-hidden="true">↗</span></a>
+
+        <a href="#contact" class="nav-button">Contact <span>↗</span></a>
+
       </nav>
     </div>
   </header>
 
+
   <main id="main">
-    <section class="hero section" id="home">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow">WELCOME TO SYNPAT</p>
-          <h1>Ideas into<br><span>reality.</span></h1>
-          <p class="hero-description">
-            We create meaningful solutions through innovation, collaboration
-            and a commitment to excellence. Discover a new way to move forward.
-          </p>
-          <a href="#about" class="primary-button">DISCOVER MORE <span aria-hidden="true">↗</span></a>
-        </div>
-        <div class="hero-image image-frame">
-          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=1400&q=85"
-               alt="Bright, modern collaborative workspace" fetchpriority="high">
-        </div>
-      </div>
-    </section>
 
-    <section class="intro section" id="about">
-      <div class="container intro-grid">
-        <p class="section-label">01 / WHO WE ARE</p>
-        <div class="intro-copy">
-          <h2>Creating value through vision and innovation.</h2>
-          <p>
-            At SynPat, we believe that every great achievement starts with an idea.
-            Our mission is to transform possibilities into practical solutions,
-            combining creativity, expertise and strategic thinking. We work with
-            people who want to make a difference.
-          </p>
-        </div>
-      </div>
-    </section>
+    <!-- HOME -->
+    <section class="hero" id="home">
 
-    <section class="services section" id="services">
-      <div class="container">
-        <div class="section-heading">
+      <div class="container hero-content">
+
+        <p class="eyebrow">EUROPEAN RESEARCH & INNOVATION PROJECT</p>
+
+        <h1>
+          SynPat:
+          <span>Synthetic Patient</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          Synthetic Patient Data Generator and AI Application
+          for Geriatric Care
+        </p>
+
+        <p class="hero-description">
+          SynPat develops a multimodal generator of synthetic patient
+          data and an AI application built on it. The data is realistic
+          and fully anonymised. The first use case is geriatric care:
+          helping clinicians tell delirium apart from depression in
+          elderly patients with dementia.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#project" class="primary-button">
+            Discover the project <span>↗</span>
+          </a>
+
+          <a href="#approach" class="text-button">
+            Explore our approach
+          </a>
+        </div>
+
+        <div class="project-meta">
           <div>
-            <p class="section-label">02 / WHAT WE DO</p>
-            <h2>Our services.</h2>
+            <span class="meta-label">Project duration</span>
+            <strong>01/10/2025 – 31/03/2028</strong>
+          </div>
+
+          <div>
+            <span class="meta-label">Funding</span>
+            <strong>Eurostars programme</strong>
           </div>
         </div>
 
-        <div class="services-grid">
-          <article class="service-card">
-            <p class="service-number">01 /</p>
-            <h3>Consulting</h3>
-            <p>Strategic guidance and professional support designed around your goals and needs.</p>
+        <p class="funding-note">
+          Co-funded by the European Union
+        </p>
+
+      </div>
+    </section>
+
+
+    <!-- PROJECT -->
+    <section class="project section" id="project">
+
+      <div class="container">
+
+        <div class="section-intro">
+          <p class="section-label">01 / THE PROJECT</p>
+          <h2>Making patient data work for better healthcare.</h2>
+        </div>
+
+        <div class="project-grid">
+
+          <article class="project-card challenge-card">
+            <span class="card-number">01</span>
+
+            <h3>The challenge</h3>
+
+            <p>
+              AI can support better and faster medical decisions,
+              but it needs large, diverse and high-quality patient data.
+              In practice such data is scarce, sensitive and hard to share.
+            </p>
+
+            <p>
+              Classic anonymisation often removes valuable detail and
+              can still leave patients identifiable. Elderly patients
+              with several conditions at once, as well as women and
+              ethnic minorities, are often underrepresented in
+              medical data.
+            </p>
           </article>
-          <article class="service-card">
-            <p class="service-number">02 /</p>
-            <h3>Development</h3>
-            <p>Turning ideas into effective solutions through planning, expertise and execution.</p>
+
+          <article class="project-card goal-card">
+            <span class="card-number">02</span>
+
+            <h3>Our goal</h3>
+
+            <p>
+              SynPat builds a synthetic data ecosystem that generates
+              realistic, anonymised patient data across several
+              modalities, such as clinical notes, medical history,
+              vital signs and EEG/ECG.
+            </p>
+
+            <p>
+              On top of it, the project develops an AI application
+              and a clinician-facing demonstrator for a concrete
+              use case in geriatric care.
+            </p>
           </article>
-          <article class="service-card">
-            <p class="service-number">03 /</p>
-            <h3>Innovation</h3>
-            <p>Exploring new opportunities and creating smarter ways to approach challenges.</p>
-          </article>
+
         </div>
       </div>
     </section>
 
-    <section class="approach section">
-      <div class="container approach-grid">
-        <div class="approach-image image-frame">
-          <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=1200&q=85"
-               alt="Contemporary team workspace" loading="lazy">
-        </div>
-        <div class="approach-copy">
-          <p class="section-label">03 / OUR APPROACH</p>
-          <h2>Built around your ambitions.</h2>
-          <p>
-            We believe that the best results come from understanding your needs.
-            Our approach combines careful planning, open communication and
-            continuous improvement.
+
+    <!-- APPROACH -->
+    <section class="approach section" id="approach">
+
+      <div class="container">
+
+        <div class="section-intro light-intro">
+          <p class="section-label">02 / OUR APPROACH</p>
+          <h2>From clinical data to meaningful clinical support.</h2>
+
+          <p class="section-description">
+            SynPat connects real clinical data, synthetic data
+            generation and clinical AI in one pipeline.
           </p>
-          <a href="#contact" class="primary-button">WORK WITH US <span aria-hidden="true">↗</span></a>
         </div>
+
+        <div class="approach-grid">
+
+          <article class="approach-card">
+            <span class="approach-number">01</span>
+            <div class="approach-icon">✚</div>
+
+            <h3>Clinical data</h3>
+
+            <p>
+              Amsterdam UMC provides real data from geriatric patients
+              with dementia, delirium and depression. The data is
+              curated, anonymised and managed according to the
+              FAIR principles.
+            </p>
+          </article>
+
+
+          <article class="approach-card">
+            <span class="approach-number">02</span>
+            <div class="approach-icon">◇</div>
+
+            <h3>Synthetic data generation</h3>
+
+            <p>
+              Generative AI models (GANs, diffusion models,
+              transformers) learn the relationships in the data
+              and create synthetic patients. Medical knowledge
+              graphs help keep the results clinically plausible.
+            </p>
+          </article>
+
+
+          <article class="approach-card">
+            <span class="approach-number">03</span>
+            <div class="approach-icon">✓</div>
+
+            <h3>Privacy and fairness checks</h3>
+
+            <p>
+              Every dataset is tested for privacy leakage, bias
+              and clinical realism. The synthetic data is designed
+              to be balanced across gender, age and background.
+            </p>
+          </article>
+
+
+          <article class="approach-card">
+            <span class="approach-number">04</span>
+            <div class="approach-icon">⌘</div>
+
+            <h3>AI application</h3>
+
+            <p>
+              A classifier based on European language and
+              vision-language models is trained on synthetic data.
+              It distinguishes delirium from depression, reports
+              confidence and suggests informative additional tests.
+            </p>
+          </article>
+
+
+          <article class="approach-card">
+            <span class="approach-number">05</span>
+            <div class="approach-icon">▣</div>
+
+            <h3>Clinical demonstrator</h3>
+
+            <p>
+              A clinician-facing tool lets healthcare professionals
+              enter hypothetical or historical patient data, view
+              AI predictions with explanations and generate reports.
+              It is validated by clinical experts at Amsterdam UMC.
+            </p>
+          </article>
+
+        </div>
+
+        <div class="approach-footer">
+          <span class="approach-line"></span>
+          <p>Trustworthy and European by design.</p>
+          <span class="approach-line"></span>
+        </div>
+
       </div>
     </section>
 
-    <section class="benefits section">
+
+    <!-- BENEFITS -->
+    <section class="benefits section" id="benefits">
+
       <div class="container">
-        <p class="section-label">04 / WHY SYNPAT</p>
-        <h2>What makes us different.</h2>
 
-        <div class="benefit-list">
-          <article class="benefit-row">
-            <span class="benefit-number">01</span>
-            <h3>Experience</h3>
-            <p>Knowledge and expertise that help us deliver meaningful results.</p>
+        <div class="section-intro">
+          <p class="section-label">03 / BENEFITS</p>
+          <h2>Creating value through synthetic data.</h2>
+        </div>
+
+        <div class="benefits-grid">
+
+          <article class="benefit-card">
+            <span class="benefit-icon">◈</span>
+            <h3>Privacy by design</h3>
+            <p>
+              AI can be trained without exposing real patients.
+            </p>
           </article>
-          <article class="benefit-row">
-            <span class="benefit-number">02</span>
-            <h3>Commitment</h3>
-            <p>We approach every project with dedication and responsibility.</p>
+
+          <article class="benefit-card">
+            <span class="benefit-icon">＋</span>
+            <h3>More data where it is missing</h3>
+            <p>
+              Synthetic data overcomes scarcity in areas such as geriatrics.
+            </p>
           </article>
-          <article class="benefit-row">
-            <span class="benefit-number">03</span>
-            <h3>Innovation</h3>
-            <p>We continuously explore better ways to create value.</p>
+
+          <article class="benefit-card">
+            <span class="benefit-icon">⚖</span>
+            <h3>Fairer AI</h3>
+            <p>
+              Balanced data helps reduce bias.
+            </p>
           </article>
-          <article class="benefit-row">
-            <span class="benefit-number">04</span>
-            <h3>Collaboration</h3>
-            <p>Strong relationships are at the heart of every successful project.</p>
+
+          <article class="benefit-card">
+            <span class="benefit-icon">↗</span>
+            <h3>Better and faster decisions</h3>
+            <p>
+              Clinicians get explainable support for complex diagnoses.
+            </p>
           </article>
+
+          <article class="benefit-card">
+            <span class="benefit-icon">◇</span>
+            <h3>Transferable</h3>
+            <p>
+              The method can be applied to other medical conditions
+              and to other fields that handle sensitive multimodal data.
+            </p>
+          </article>
+
         </div>
       </div>
     </section>
 
+
+    <!-- NEWS -->
     <section class="news section" id="news">
-      <div class="container">
-        <p class="section-label">05 / LATEST UPDATES</p>
-        <h2 class="news-title">News &amp; insights.</h2>
 
-        <div class="news-grid">
-          <article class="news-card">
-            <div class="news-image image-frame">
-              <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=1000&q=85"
-                   alt="Colleagues working together" loading="lazy">
-            </div>
-            <p class="news-category">COMPANY / UPDATE</p>
-            <h3>A new chapter begins.</h3>
-            <p>Discover our latest developments, ideas and initiatives as we continue moving forward.</p>
-          </article>
-          <article class="news-card">
-            <div class="news-image image-frame">
-              <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1000&q=85"
-                   alt="Planning and reviewing a business project" loading="lazy">
-            </div>
-            <p class="news-category">IDEAS / PERSPECTIVES</p>
-            <h3>Thinking beyond limits.</h3>
-            <p>Exploring new perspectives and opportunities for a more innovative future.</p>
-          </article>
+      <div class="container">
+
+        <div class="section-intro">
+          <p class="section-label">04 / NEWS</p>
+          <h2>Latest news and updates.</h2>
+          <p class="section-description">
+            Follow the progress of SynPat and discover updates
+            from our research and innovation activities.
+          </p>
         </div>
+
+        <div class="empty-state">
+          <span class="empty-state-icon">✳</span>
+          <h3>News and updates coming soon.</h3>
+          <p>
+            Check back soon for the latest news from the SynPat project.
+          </p>
+        </div>
+
       </div>
     </section>
 
-    <section class="partners section">
-      <div class="container">
-        <h2>Our partners.</h2>
-        <div class="partner-list" aria-label="Partner names">
-          <span>PARTNER ONE</span>
-          <span>PARTNER TWO</span>
-          <span>PARTNER THREE</span>
-          <span>PARTNER FOUR</span>
+
+    <!-- PUBLICATIONS -->
+    <section class="publications section" id="publications">
+
+      <div class="container publications-inner">
+
+        <div>
+          <p class="section-label">05 / PUBLICATIONS</p>
+          <h2>Research and publications.</h2>
+          <p class="section-description">
+            Scientific publications and research outputs from the
+            SynPat project will be shared here.
+          </p>
         </div>
+
+        <div class="publication-placeholder">
+          <span>↗</span>
+          <p>Publications will be available here.</p>
+        </div>
+
       </div>
     </section>
 
+
+    <!-- PARTNERS -->
+    <section class="partners section" id="partners">
+
+      <div class="container">
+
+        <div class="section-intro">
+          <p class="section-label">06 / OUR PARTNERS</p>
+          <h2>A European collaboration.</h2>
+          <p class="section-description">
+            SynPat brings together expertise in science, artificial
+            intelligence and clinical research.
+          </p>
+        </div>
+
+        <div class="partners-grid">
+
+          <article class="partner-card">
+            <span class="partner-country">GERMANY</span>
+            <h3>TWT</h3>
+            <p>
+              TWT GmbH Science & Innovation
+            </p>
+            <span class="partner-role">Project Coordinator</span>
+          </article>
+
+          <article class="partner-card">
+            <span class="partner-country">NETHERLANDS</span>
+            <h3>Semlab</h3>
+            <p>
+              Artificial Intelligence
+            </p>
+            <span class="partner-role">Project Partner</span>
+          </article>
+
+          <article class="partner-card">
+            <span class="partner-country">NETHERLANDS</span>
+            <h3>Amsterdam UMC</h3>
+            <p>
+              University Medical Centers
+            </p>
+            <span class="partner-role">Clinical Research Partner</span>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- CONTACT -->
     <section class="contact section" id="contact">
-      <div class="container">
-        <p class="section-label">06 / GET IN TOUCH</p>
-        <h2>Let's create<br>something great.</h2>
-        <p>Have an idea or a project in mind? We would love to hear from you.</p>
-        <a href="mailto:info@example.com" class="primary-button">CONTACT US <span aria-hidden="true">↗</span></a>
+
+      <div class="container contact-grid">
+
+        <div class="contact-heading">
+          <p class="section-label">07 / CONTACT</p>
+          <h2>Let's connect.</h2>
+          <p>
+            For further information about SynPat, please get in touch
+            with the project team.
+          </p>
+        </div>
+
+        <div class="contact-details">
+
+          <div class="contact-person">
+            <h3>Dr. Michael Herrnberger</h3>
+            <a href="mailto:michael.herrnberger@twt-gmbh.de">
+              michael.herrnberger@twt-gmbh.de
+            </a>
+          </div>
+
+          <div class="contact-person">
+            <h3>Dr. Alina Peter</h3>
+            <a href="mailto:alina.peter@twt-gmbh.de">
+              alina.peter@twt-gmbh.de
+            </a>
+          </div>
+
+          <div class="contact-person">
+            <h3>General enquiries</h3>
+            <a href="mailto:research@twt-gmbh.de">
+              research@twt-gmbh.de
+            </a>
+          </div>
+
+          <div class="contact-address">
+            <h3>TWT GmbH Science & Innovation</h3>
+            <p>
+              Industriestraße 6<br>
+              70565 Stuttgart<br>
+              Germany
+            </p>
+          </div>
+
+        </div>
       </div>
     </section>
+
   </main>
 
+
+  <!-- FOOTER -->
   <footer class="site-footer">
-    <div class="container footer-content">
-      <span>© <span id="current-year">2026</span> SynPat. All rights reserved.</span>
-      <span>Built with vision. Driven by innovation.</span>
+
+    <div class="container footer-main">
+
+      <a href="#home" class="footer-logo">
+        <img src="assets/images/logo.webp.png" alt="">
+        <span>SynPat</span>
+      </a>
+
+      <p>
+        Synthetic Patient Data Generator and AI Application
+        for Geriatric Care.
+      </p>
+
+      <a href="#home" class="back-to-top">Back to top ↑</a>
+
     </div>
+
+    <div class="container footer-bottom">
+      <span>© <span id="current-year">2026</span> SynPat. All rights reserved.</span>
+      <span>Co-funded by the European Union</span>
+    </div>
+
   </footer>
+
 </body>
 </html>
