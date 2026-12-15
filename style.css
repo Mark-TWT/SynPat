@@ -262,15 +262,15 @@ h1, h2 { text-wrap: balance; }
 }
 
 .site-header .logo img {
-    width: 48px;
-    height: 48px;
+    width: 64px;
+    height: 64px;
     object-fit: contain;
     flex-shrink: 0;
 }
 
 @media (max-width: 760px) {
     .site-header .logo img {
-        width: 40px;
-        height: 40px;
+        width: 52px;
+        height: 52px;
     }
 }
