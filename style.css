@@ -52,8 +52,14 @@ button { font: inherit; }
   display: flex; align-items: center; justify-content: space-between;
   gap: 28px;
 }
-.logo { flex: 0 0 auto; font-size: 30px; font-weight: 800; letter-spacing: -2px; }
-.logo,
+.logo {
+    flex: 0 0 auto;
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -2px;
+    color: #006682;
+}
+
 .logo span {
     color: #006682;
 }
