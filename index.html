@@ -1,759 +1,209 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="SynPat - Building ideas into reality.">
+  <meta name="description" content="SynPat — Building ideas into reality.">
+  <meta name="theme-color" content="#f4f3ed">
   <title>SynPat | Creative Solutions</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-  <style>
-    :root {
-      --dark: #17251f;
-      --green: #b7d6a5;
-      --cream: #f4f3ed;
-      --white: #ffffff;
-      --muted: #788078;
-    }
-
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      font-family: 'DM Sans', sans-serif;
-      background: var(--cream);
-      color: var(--dark);
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    .container {
-      width: min(1200px, 88%);
-      margin: auto;
-    }
-
-    /* NAVIGATION */
-
-    header {
-      height: 85px;
-      display: flex;
-      align-items: center;
-      background: var(--cream);
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      border-bottom: 1px solid #dedfd7;
-    }
-
-    nav {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      width: 100%;
-    }
-
-    .logo {
-      font-size: 30px;
-      font-weight: 800;
-      letter-spacing: -2px;
-    }
-
-    .logo span {
-      color: #769d65;
-    }
-
-    .nav-links {
-      display: flex;
-      gap: 32px;
-      list-style: none;
-      font-size: 13px;
-      font-weight: 600;
-    }
-
-    .nav-links a:hover {
-      color: #769d65;
-    }
-
-    .nav-button {
-      background: var(--dark);
-      color: white;
-      padding: 13px 22px;
-      border-radius: 30px;
-      font-size: 12px;
-      font-weight: 700;
-    }
-
-    /* HERO */
-
-    .hero {
-      min-height: 680px;
-      display: flex;
-      align-items: center;
-      padding: 90px 0;
-    }
-
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.1fr 0.9fr;
-      gap: 70px;
-      align-items: center;
-    }
-
-    .eyebrow {
-      text-transform: uppercase;
-      font-size: 11px;
-      letter-spacing: 3px;
-      font-weight: 700;
-      color: #769d65;
-      margin-bottom: 25px;
-    }
-
-    h1 {
-      font-size: clamp(55px, 7vw, 95px);
-      line-height: 0.98;
-      letter-spacing: -6px;
-      margin-bottom: 30px;
-    }
-
-    h1 span {
-      color: #769d65;
-    }
-
-    .hero-description {
-      font-size: 16px;
-      line-height: 1.8;
-      color: var(--muted);
-      max-width: 450px;
-      margin-bottom: 35px;
-    }
-
-    .primary-button {
-      display: inline-block;
-      background: var(--dark);
-      color: white;
-      padding: 17px 30px;
-      border-radius: 40px;
-      font-size: 13px;
-      font-weight: 700;
-      transition: 0.3s;
-    }
-
-    .primary-button:hover {
-      background: #769d65;
-      transform: translateY(-3px);
-    }
-
-    .hero-image {
-      height: 480px;
-      border-radius: 5px;
-      overflow: hidden;
-      background: #cbd4c3;
-    }
-
-    .hero-image img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-
-    /* INTRO */
-
-    .intro {
-      background: var(--dark);
-      color: white;
-      padding: 110px 0;
-    }
-
-    .intro-grid {
-      display: grid;
-      grid-template-columns: 0.7fr 1.3fr;
-      gap: 80px;
-    }
-
-    .section-label {
-      font-size: 11px;
-      letter-spacing: 3px;
-      text-transform: uppercase;
-      color: #b7d6a5;
-      font-weight: 700;
-    }
-
-    .intro h2 {
-      font-size: clamp(35px, 5vw, 60px);
-      line-height: 1.15;
-      letter-spacing: -3px;
-      margin-bottom: 25px;
-    }
-
-    .intro p {
-      color: #b9c3bc;
-      font-size: 15px;
-      line-height: 1.9;
-      max-width: 650px;
-    }
-
-    /* SERVICES */
-
-    .services {
-      padding: 120px 0;
-    }
-
-    .section-heading {
-      display: flex;
-      justify-content: space-between;
-      align-items: end;
-      margin-bottom: 60px;
-      gap: 30px;
-    }
-
-    .section-heading h2 {
-      font-size: clamp(40px, 5vw, 65px);
-      letter-spacing: -4px;
-      margin-top: 15px;
-    }
-
-    .services-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
-    }
-
-    .service-card {
-      background: white;
-      padding: 40px 30px;
-      min-height: 280px;
-      transition: 0.3s;
-      border-bottom: 3px solid transparent;
-    }
-
-    .service-card:hover {
-      transform: translateY(-7px);
-      border-color: #8eaf7e;
-    }
-
-    .service-number {
-      color: #8eaf7e;
-      font-size: 13px;
-      font-weight: 700;
-      margin-bottom: 50px;
-    }
-
-    .service-card h3 {
-      font-size: 23px;
-      margin-bottom: 15px;
-    }
-
-    .service-card p {
-      color: var(--muted);
-      font-size: 14px;
-      line-height: 1.8;
-    }
-
-    /* APPROACH */
-
-    .approach {
-      padding: 110px 0;
-      background: #e6e9df;
-    }
-
-    .approach-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 90px;
-      align-items: center;
-    }
-
-    .approach-image {
-      height: 450px;
-      overflow: hidden;
-    }
-
-    .approach-image img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-
-    .approach h2 {
-      font-size: clamp(40px, 5vw, 62px);
-      line-height: 1.1;
-      letter-spacing: -4px;
-      margin: 20px 0;
-    }
-
-    .approach p {
-      color: #657067;
-      font-size: 15px;
-      line-height: 1.9;
-      margin-bottom: 30px;
-    }
-
-    /* BENEFITS */
-
-    .benefits {
-      padding: 120px 0;
-      background: white;
-    }
-
-    .benefits h2 {
-      font-size: clamp(40px, 5vw, 65px);
-      letter-spacing: -4px;
-      margin: 20px 0 55px;
-    }
-
-    .benefit-row {
-      display: grid;
-      grid-template-columns: 70px 1fr 1fr;
-      gap: 30px;
-      align-items: center;
-      padding: 28px 0;
-      border-top: 1px solid #dedfd7;
-    }
-
-    .benefit-row span {
-      color: #8eaf7e;
-      font-weight: 700;
-    }
-
-    .benefit-row h3 {
-      font-size: 22px;
-    }
-
-    .benefit-row p {
-      color: var(--muted);
-      font-size: 14px;
-      line-height: 1.7;
-    }
-
-    /* NEWS */
-
-    .news {
-      padding: 110px 0;
-    }
-
-    .news-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 25px;
-      margin-top: 50px;
-    }
-
-    .news-card img {
-      width: 100%;
-      height: 270px;
-      object-fit: cover;
-      margin-bottom: 22px;
-    }
-
-    .news-card small {
-      color: #769d65;
-      text-transform: uppercase;
-      letter-spacing: 2px;
-      font-weight: 700;
-    }
-
-    .news-card h3 {
-      font-size: 25px;
-      margin: 12px 0;
-    }
-
-    .news-card p {
-      color: var(--muted);
-      font-size: 14px;
-      line-height: 1.8;
-    }
-
-    /* PARTNERS */
-
-    .partners {
-      padding: 80px 0;
-      background: #e6e9df;
-      text-align: center;
-    }
-
-    .partners h2 {
-      font-size: 35px;
-      margin-bottom: 40px;
-    }
-
-    .partner-list {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 60px;
-      font-size: 19px;
-      font-weight: 800;
-      color: #829080;
-    }
-
-    /* CONTACT */
-
-    .contact {
-      padding: 110px 0;
-      background: var(--dark);
-      color: white;
-    }
-
-    .contact h2 {
-      font-size: clamp(45px, 7vw, 85px);
-      line-height: 1;
-      letter-spacing: -5px;
-      margin: 25px 0;
-    }
-
-    .contact p {
-      color: #b9c3bc;
-      margin-bottom: 35px;
-      line-height: 1.8;
-    }
-
-    .contact .primary-button {
-      background: var(--green);
-      color: var(--dark);
-    }
-
-    footer {
-      background: #101b16;
-      color: #aab4ac;
-      padding: 35px 0;
-      font-size: 12px;
-    }
-
-    .footer-content {
-      display: flex;
-      justify-content: space-between;
-      gap: 20px;
-      flex-wrap: wrap;
-    }
-
-    /* MOBILE */
-
-    @media(max-width: 800px) {
-      .nav-links {
-        display: none;
-      }
-
-      .hero-grid,
-      .intro-grid,
-      .approach-grid {
-        grid-template-columns: 1fr;
-        gap: 40px;
-      }
-
-      .hero {
-        padding: 65px 0;
-      }
-
-      .hero-image {
-        height: 350px;
-      }
-
-      .services-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .section-heading {
-        display: block;
-      }
-
-      .approach-image {
-        height: 320px;
-      }
-
-      .benefit-row {
-        grid-template-columns: 40px 1fr;
-        gap: 15px;
-      }
-
-      .benefit-row p {
-        grid-column: 2;
-      }
-
-      .news-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .partner-list {
-        gap: 25px;
-      }
-
-      h1 {
-        letter-spacing: -3px;
-      }
-
-      .contact h2 {
-        letter-spacing: -3px;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
-
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <header>
-    <div class="container">
-      <nav>
-        <a href="#home" class="logo">Syn<span>Pat.</span></a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="logo" aria-label="SynPat home">Syn<span>Pat.</span></a>
 
+      <button class="menu-toggle" type="button" aria-label="Open navigation menu"
+              aria-expanded="false" aria-controls="primary-navigation">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="primary-navigation" aria-label="Main navigation">
         <ul class="nav-links">
           <li><a href="#home">Home</a></li>
           <li><a href="#about">About</a></li>
           <li><a href="#services">Services</a></li>
           <li><a href="#news">News</a></li>
         </ul>
-
-        <a href="#contact" class="nav-button">LET'S TALK ↗</a>
+        <a href="#contact" class="nav-button">LET'S TALK <span aria-hidden="true">↗</span></a>
       </nav>
     </div>
   </header>
 
-  <main>
-
-    <section class="hero" id="home">
+  <main id="main">
+    <section class="hero section" id="home">
       <div class="container hero-grid">
-
-        <div>
-          <div class="eyebrow">WELCOME TO SYNPAT</div>
-
-          <h1>
-            Ideas into<br>
-            <span>reality.</span>
-          </h1>
-
+        <div class="hero-copy">
+          <p class="eyebrow">WELCOME TO SYNPAT</p>
+          <h1>Ideas into<br><span>reality.</span></h1>
           <p class="hero-description">
-            We create meaningful solutions through innovation,
-            collaboration and a commitment to excellence.
-            Discover a new way to move forward.
+            We create meaningful solutions through innovation, collaboration
+            and a commitment to excellence. Discover a new way to move forward.
           </p>
-
-          <a href="#about" class="primary-button">DISCOVER MORE ↗</a>
+          <a href="#about" class="primary-button">DISCOVER MORE <span aria-hidden="true">↗</span></a>
         </div>
-
-        <div class="hero-image">
-          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=1000" alt="Modern workspace">
+        <div class="hero-image image-frame">
+          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=1400&q=85"
+               alt="Bright, modern collaborative workspace" fetchpriority="high">
         </div>
-
       </div>
     </section>
 
-    <section class="intro" id="about">
+    <section class="intro section" id="about">
       <div class="container intro-grid">
-
-        <div>
-          <div class="section-label">01 / WHO WE ARE</div>
-        </div>
-
-        <div>
+        <p class="section-label">01 / WHO WE ARE</p>
+        <div class="intro-copy">
           <h2>Creating value through vision and innovation.</h2>
-
           <p>
-            At SynPat, we believe that every great achievement
-            starts with an idea. Our mission is to transform
-            possibilities into practical solutions, combining
-            creativity, expertise and strategic thinking.
-            We work with people who want to make a difference.
+            At SynPat, we believe that every great achievement starts with an idea.
+            Our mission is to transform possibilities into practical solutions,
+            combining creativity, expertise and strategic thinking. We work with
+            people who want to make a difference.
           </p>
         </div>
-
       </div>
     </section>
 
-    <section class="services" id="services">
+    <section class="services section" id="services">
       <div class="container">
-
         <div class="section-heading">
           <div>
-            <div class="section-label">02 / WHAT WE DO</div>
+            <p class="section-label">02 / WHAT WE DO</p>
             <h2>Our services.</h2>
           </div>
         </div>
 
         <div class="services-grid">
-
-          <div class="service-card">
-            <div class="service-number">01 /</div>
+          <article class="service-card">
+            <p class="service-number">01 /</p>
             <h3>Consulting</h3>
-            <p>
-              Strategic guidance and professional support
-              designed around your goals and needs.
-            </p>
-          </div>
-
-          <div class="service-card">
-            <div class="service-number">02 /</div>
+            <p>Strategic guidance and professional support designed around your goals and needs.</p>
+          </article>
+          <article class="service-card">
+            <p class="service-number">02 /</p>
             <h3>Development</h3>
-            <p>
-              Turning ideas into effective solutions
-              through planning, expertise and execution.
-            </p>
-          </div>
-
-          <div class="service-card">
-            <div class="service-number">03 /</div>
+            <p>Turning ideas into effective solutions through planning, expertise and execution.</p>
+          </article>
+          <article class="service-card">
+            <p class="service-number">03 /</p>
             <h3>Innovation</h3>
-            <p>
-              Exploring new opportunities and creating
-              smarter ways to approach challenges.
-            </p>
-          </div>
-
+            <p>Exploring new opportunities and creating smarter ways to approach challenges.</p>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="approach">
+    <section class="approach section">
       <div class="container approach-grid">
-
-        <div class="approach-image">
-          <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=1000" alt="Collaborative workspace">
+        <div class="approach-image image-frame">
+          <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=1200&q=85"
+               alt="Contemporary team workspace" loading="lazy">
         </div>
-
-        <div>
-          <div class="section-label">03 / OUR APPROACH</div>
-
+        <div class="approach-copy">
+          <p class="section-label">03 / OUR APPROACH</p>
           <h2>Built around your ambitions.</h2>
-
           <p>
-            We believe that the best results come from
-            understanding your needs. Our approach combines
-            careful planning, open communication and
+            We believe that the best results come from understanding your needs.
+            Our approach combines careful planning, open communication and
             continuous improvement.
           </p>
-
-          <a href="#contact" class="primary-button">WORK WITH US ↗</a>
+          <a href="#contact" class="primary-button">WORK WITH US <span aria-hidden="true">↗</span></a>
         </div>
-
       </div>
     </section>
 
-    <section class="benefits">
+    <section class="benefits section">
       <div class="container">
-
-        <div class="section-label">04 / WHY SYNPAT</div>
+        <p class="section-label">04 / WHY SYNPAT</p>
         <h2>What makes us different.</h2>
 
-        <div class="benefit-row">
-          <span>01</span>
-          <h3>Experience</h3>
-          <p>Knowledge and expertise that help us deliver meaningful results.</p>
+        <div class="benefit-list">
+          <article class="benefit-row">
+            <span class="benefit-number">01</span>
+            <h3>Experience</h3>
+            <p>Knowledge and expertise that help us deliver meaningful results.</p>
+          </article>
+          <article class="benefit-row">
+            <span class="benefit-number">02</span>
+            <h3>Commitment</h3>
+            <p>We approach every project with dedication and responsibility.</p>
+          </article>
+          <article class="benefit-row">
+            <span class="benefit-number">03</span>
+            <h3>Innovation</h3>
+            <p>We continuously explore better ways to create value.</p>
+          </article>
+          <article class="benefit-row">
+            <span class="benefit-number">04</span>
+            <h3>Collaboration</h3>
+            <p>Strong relationships are at the heart of every successful project.</p>
+          </article>
         </div>
-
-        <div class="benefit-row">
-          <span>02</span>
-          <h3>Commitment</h3>
-          <p>We approach every project with dedication and responsibility.</p>
-        </div>
-
-        <div class="benefit-row">
-          <span>03</span>
-          <h3>Innovation</h3>
-          <p>We continuously explore better ways to create value.</p>
-        </div>
-
-        <div class="benefit-row">
-          <span>04</span>
-          <h3>Collaboration</h3>
-          <p>Strong relationships are at the heart of every successful project.</p>
-        </div>
-
       </div>
     </section>
 
-    <section class="news" id="news">
+    <section class="news section" id="news">
       <div class="container">
-
-        <div class="section-label">05 / LATEST UPDATES</div>
-        <h2 style="font-size:55px; letter-spacing:-3px; margin-top:15px;">
-          News & insights.
-        </h2>
+        <p class="section-label">05 / LATEST UPDATES</p>
+        <h2 class="news-title">News &amp; insights.</h2>
 
         <div class="news-grid">
-
           <article class="news-card">
-            <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=900" alt="Team meeting">
-
-            <small>Company / Update</small>
+            <div class="news-image image-frame">
+              <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=1000&q=85"
+                   alt="Colleagues working together" loading="lazy">
+            </div>
+            <p class="news-category">COMPANY / UPDATE</p>
             <h3>A new chapter begins.</h3>
-
-            <p>
-              Discover our latest developments, ideas and
-              initiatives as we continue moving forward.
-            </p>
+            <p>Discover our latest developments, ideas and initiatives as we continue moving forward.</p>
           </article>
-
           <article class="news-card">
-            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=900" alt="Business planning">
-
-            <small>Ideas / Perspectives</small>
+            <div class="news-image image-frame">
+              <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1000&q=85"
+                   alt="Planning and reviewing a business project" loading="lazy">
+            </div>
+            <p class="news-category">IDEAS / PERSPECTIVES</p>
             <h3>Thinking beyond limits.</h3>
-
-            <p>
-              Exploring new perspectives and opportunities
-              for a more innovative future.
-            </p>
+            <p>Exploring new perspectives and opportunities for a more innovative future.</p>
           </article>
-
         </div>
       </div>
     </section>
 
-    <section class="partners">
+    <section class="partners section">
       <div class="container">
-
         <h2>Our partners.</h2>
-
-        <div class="partner-list">
+        <div class="partner-list" aria-label="Partner names">
           <span>PARTNER ONE</span>
           <span>PARTNER TWO</span>
           <span>PARTNER THREE</span>
           <span>PARTNER FOUR</span>
         </div>
-
       </div>
     </section>
 
-    <section class="contact" id="contact">
+    <section class="contact section" id="contact">
       <div class="container">
-
-        <div class="section-label">06 / GET IN TOUCH</div>
-
+        <p class="section-label">06 / GET IN TOUCH</p>
         <h2>Let's create<br>something great.</h2>
-
-        <p>
-          Have an idea or a project in mind?
-          We would love to hear from you.
-        </p>
-
-        <a href="mailto:info@example.com" class="primary-button">
-          CONTACT US ↗
-        </a>
-
+        <p>Have an idea or a project in mind? We would love to hear from you.</p>
+        <a href="mailto:info@example.com" class="primary-button">CONTACT US <span aria-hidden="true">↗</span></a>
       </div>
     </section>
-
   </main>
 
-  <footer>
+  <footer class="site-footer">
     <div class="container footer-content">
-      <span>© 2026 SynPat. All rights reserved.</span>
+      <span>© <span id="current-year">2026</span> SynPat. All rights reserved.</span>
       <span>Built with vision. Driven by innovation.</span>
     </div>
   </footer>
-
 </body>
 </html>
