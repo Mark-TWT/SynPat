@@ -48,7 +48,7 @@ button { font: inherit; }
   border-bottom: 1px solid var(--color-line);
 }
 .header-inner {
-  min-height: 84px;
+  min-height: 96px;
   display: flex; align-items: center; justify-content: space-between;
   gap: 28px;
 }
@@ -65,9 +65,14 @@ button { font: inherit; }
 }
 .site-nav { display: flex; align-items: center; gap: clamp(24px, 4vw, 54px); }
 .nav-links {
-  display: flex; align-items: center; gap: clamp(20px, 3vw, 36px);
-  margin: 0; padding: 0; list-style: none;
-  font-size: 13px; font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: clamp(24px, 3vw, 38px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 16px;
+  font-weight: 500;
 }
 .nav-links a { transition: color .2s ease; }
 .nav-links a:hover, .nav-links a:focus-visible { color: var(--color-green-dark); }
