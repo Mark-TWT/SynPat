@@ -13,10 +13,7 @@
 
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 90px; }
-body {
-  margin: 0;
-  font-family: "DM Sans", sans-serif;
-  background: var(--color-cream);
+  font-family: Georgia, "Times New Roman", serif;
   color: var(--color-dark);
   -webkit-font-smoothing: antialiased;
   overflow-wrap: break-word;
@@ -246,11 +243,7 @@ h1, h2 { text-wrap: balance; }
     animation-iteration-count: 1 !important;
   }
 }
-/* SynPat brand font */
-body,
-body * {
-    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-}
+
 
 /* Header logo */
 .site-header .logo {
