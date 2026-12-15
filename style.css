@@ -246,3 +246,29 @@ h1, h2 { text-wrap: balance; }
     animation-iteration-count: 1 !important;
   }
 }
+/* SynPat brand font */
+body,
+body * {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Header logo */
+.site-header .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.site-header .logo img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+@media (max-width: 760px) {
+    .site-header .logo img {
+        width: 40px;
+        height: 40px;
+    }
+}
