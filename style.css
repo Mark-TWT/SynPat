@@ -63,7 +63,11 @@ button { font: inherit; }
 .logo span {
     color: #006682;
 }
-.site-nav { display: flex; align-items: center; gap: clamp(24px, 4vw, 54px); }
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
 .nav-links {
   display: flex;
   align-items: center;
@@ -71,8 +75,8 @@ button { font: inherit; }
   margin: 0;
   padding: 0;
   list-style: none;
-  font-size: 16px;
-  font-weight: 500;
+  font-size: 17px;
+  font-weight: 400;
 }
 .nav-links a { transition: color .2s ease; }
 .nav-links a:hover, .nav-links a:focus-visible { color: var(--color-green-dark); }
