@@ -138,11 +138,12 @@ img { display: block; max-width: 100%; }
 
 .approach-section { background: #fff; }
 .section-intro {
-  max-width: 940px;
+  max-width: none;
   margin: -22px auto 58px;
   text-align: center;
-  font-size: clamp(19px, 2vw, 25px);
+  font-size: clamp(18px, 1.8vw, 23px);
   line-height: 1.45;
+  white-space: nowrap;
 }
 .pipeline-grid {
   display: grid;
@@ -371,6 +372,10 @@ img { display: block; max-width: 100%; }
 
   .challenge-goal-grid { grid-template-columns: 1fr; gap: 18px; }
   .project-box { min-height: 0; }
+
+  .section-intro {
+    white-space: normal;
+  }
 
   .pipeline-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
