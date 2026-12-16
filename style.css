@@ -171,7 +171,7 @@ img { display: block; max-width: 100%; }
 
 /* Enlarge only the puzzle icon */
 .benefit-item:nth-child(4) .benefit-icon {
-  transform: scale(1.35);
+  transform: scale(1.8);
 }
 
 .benefit-item h3 {
